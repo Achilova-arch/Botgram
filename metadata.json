@@ -1,0 +1,6 @@
+{
+  "name": "BotGram — Мессенджер с AI-ботами",
+  "description": "Веб-мессенджер в стиле Telegram, где вместо обычных контактов вы общаетесь с умными AI-ботами разных специализаций и создаёте своих ботов.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
